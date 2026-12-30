@@ -1,0 +1,370 @@
+# Blocks of the circuit on the home page.
+# row: 1 technology, 2 companies, 3 community, 4 policy. col: 2 is 2017, 9 is 2024, 10-11 are 2025, 12-13 are 2026.
+# A block with "job" opens the text of that job in jobs.yaml. The rest carry their own text.
+
+- id: telefonica
+  row: 2
+  col: 2
+  span: 2
+  kind: companies
+  icon: microphone-2
+  label: Telefónica
+  logo: telefonica
+  job: telefonica
+
+- id: morcubot
+  row: 1
+  col: 3
+  span: 1
+  kind: technology
+  icon: message-chatbot
+  label: Morcu-bot
+  title: Morcu-bot
+  role: Degree project, UC3M
+  years: '2018'
+  bullets:
+    - A chatbot that recommends films and series by voice or text, in Spanish, four years before ChatGPT.
+    - It has its own language engine, a recommender and an Android app.
+  links:
+    - text: Read the project
+      url: https://e-archivo.uc3m.es/handle/10016/29508
+    - text: Code
+      url: https://github.com/Morcu/morcu-bot
+
+- id: singularbot
+  row: 1
+  col: 4
+  span: 2
+  kind: technology
+  icon: hanger
+  label: SingularBot
+  job: singularbot
+
+- id: bbva
+  row: 2
+  col: 4
+  span: 2
+  kind: companies
+  icon: building-bank
+  label: BBVA
+  logo: bbva
+  job: bbva
+
+- id: qmadrid
+  row: 3
+  col: 4
+  span: 1
+  kind: centre
+  icon: users-group
+  label: Entangle
+  logo: entangle
+  title: Entangle and Quantum Madrid
+  role: Co-founder and organiser
+  years: 2019 to now
+  bullets:
+    - Entangle is the non-profit I co-founded to build Spain’s quantum and deep-tech ecosystem.
+    - 'Quantum Madrid is its most active community, with more than 1,400 members: talks, workshops, visits and a yearly hackathon.'
+  links:
+    - text: entangle.es
+      url: https://entangle.es/
+    - text: Quantum Madrid
+      url: https://www.meetup.com/quantummadrid/
+
+- id: advocate
+  row: 3
+  col: 5
+  span: 1
+  kind: community
+  icon: presentation
+  label: Qiskit
+  title: Qiskit Advocate
+  role: IBM
+  years: 2020 to now
+  bullets:
+    - Part of IBM’s programme for people who teach quantum computing and contribute to its tools.
+    - I gave workshops for Codemotion, UPM and Northwestern University.
+  links:
+    - text: See the badge
+      url: https://www.credly.com/badges/53f0c0ea-4fd8-4a8e-87c3-0b0cc465e9fd
+
+- id: tutorial
+  row: 1
+  col: 6
+  span: 1
+  kind: technology
+  icon: git-merge
+  label: Qiskit code
+  title: Contributions to Qiskit
+  role: Open source
+  years: '2021'
+  bullets:
+    - Co-author of the official tutorial on Iterative Phase Estimation.
+    - Contributor to rustworkx, the graph library that Qiskit uses.
+  links:
+    - text: Open the tutorial
+      url: https://github.com/Qiskit/qiskit-tutorials/blob/master/tutorials/algorithms/09_IQPE.ipynb
+    - text: All projects
+      url: /projects/
+
+- id: imeureka
+  row: 2
+  col: 6
+  span: 1
+  kind: companies
+  icon: shield-check
+  label: Imeureka
+  logo: imeureka
+  job: imeureka
+
+- id: hack21
+  row: 3
+  col: 6
+  span: 1
+  kind: community
+  icon: code
+  label: Hackathon
+  title: Quantum Madrid hackathon
+  role: Organiser
+  years: '2021'
+  bullets:
+    - The second edition, held at UAM as part of Qiskit Fall Fest.
+  links:
+    - text: Hackathon website
+      url: https://quantummadrid.github.io/
+
+- id: braket
+  row: 1
+  col: 7
+  span: 1
+  kind: technology
+  icon: plug-connected
+  label: Braket
+  title: Qiskit provider for Amazon Braket
+  role: Creator
+  years: '2022'
+  bullets:
+    - The open-source tool that runs Qiskit circuits on the quantum hardware in Amazon Braket.
+    - AWS presented it on its quantum computing blog.
+  links:
+    - text: AWS blog
+      url: https://aws.amazon.com/blogs/quantum-computing/introducing-the-qiskit-provider-for-amazon-braket
+    - text: Code
+      url: https://github.com/qiskit-community/qiskit-braket-provider
+
+- id: mahou
+  row: 2
+  col: 7
+  span: 2
+  kind: companies
+  icon: beer
+  label: Mahou San Miguel
+  logo: mahou
+  job: mahou
+
+- id: nyuad
+  row: 3
+  col: 7
+  span: 2
+  kind: community
+  icon: school
+  label: NYU Abu Dhabi
+  title: NYU Abu Dhabi hackathon
+  role: Mentor
+  years: 2022 to 2025
+  bullets:
+    - Mentor in four editions of this quantum computing and AI hackathon for social good.
+    - I introduced Qiskit to the students at the opening of the 2022 edition.
+  links:
+    - text: Hackathon website
+      url: https://hackathon.nyuad.nyu.edu/
+
+- id: art
+  row: 1
+  col: 8
+  span: 1
+  kind: technology
+  icon: palette
+  label: Quantum art
+  title: Quantum Art
+  role: Exhibiting artist, New York
+  years: '2023'
+  bullets:
+    - Qubit Carousel, a series of fractals drawn from qubit states, made with Wiktor Mazin and Kate Marshall.
+    - Shown at Microscope Gallery in an exhibition by IBM Quantum and Parsons School of Design.
+  links:
+    - text: See the exhibition
+      url: https://microscopegallery.com/quantum-art/
+
+- id: quic
+  row: 2
+  col: 9
+  span: 1
+  kind: centre
+  icon: atom
+  label: QuIC
+  rows: 3
+  logo: quic
+  job: quic
+
+- id: msc
+  row: 1
+  col: 10
+  span: 4
+  kind: technology
+  icon: cpu
+  label: MSc in Quantum Technologies
+  title: MSc in Quantum Technologies
+  role: CSIC and UIMP
+  years: 2024 to 2026
+  bullets:
+    - Thesis at IMB-CNM on the design of superconducting resonators.
+  links:
+    - text: Education and certificates
+      url: /certificates/
+
+- id: expo
+  row: 2
+  col: 10
+  span: 2
+  kind: companies
+  icon: building-community
+  label: Q-Expo, QBC Summit
+  title: Q-Expo and QBC Summit
+  role: Member of both steering committees
+  years: 2024 to now
+  bullets:
+    - Two of the meeting points of Europe’s quantum industry. I help shape the programme and bring in sponsors and exhibitors.
+    - I have moderated sessions in Amsterdam, Padua and Paris-Saclay.
+  links:
+    - text: Q-Expo
+      url: https://qexpo.org/
+    - text: QBC Summit
+      url: https://qbc-summit.org/
+
+- id: supply
+  row: 2
+  col: 12
+  span: 2
+  kind: companies
+  icon: truck-delivery
+  label: Supply chain
+  title: Global Quantum Supply Chain Flows
+  role: Contributor to the analysis
+  years: '2026'
+  bullets:
+    - A study by six quantum industry associations of where the critical components come from.
+    - It covers 160 companies.
+  links:
+    - text: Read the study
+      url: https://8441224.hs-sites.com/global-quantum-supply-chain
+
+- id: fallfest
+  row: 3
+  col: 11
+  span: 1
+  kind: community
+  icon: code
+  label: Hackathon
+  title: Quantum Madrid hackathon
+  role: Organiser
+  years: 2025 and 2026
+  bullets:
+    - In 2025 at UPM. In 2026 at 42 Madrid, with around 100 people, 14 teams and 8 challenges.
+    - IBM recognised me as a Qiskit Fall Fest Mentor for it.
+  links:
+    - text: Hackathon website
+      url: https://quantummadrid.github.io/
+
+- id: aisummit
+  row: 3
+  col: 12
+  span: 1
+  kind: community
+  icon: bulb
+  label: AI Summit
+  title: Quantum x AI Summit
+  role: Co-organiser
+  years: '2026'
+  bullets:
+    - An industry day by Entangle in San Sebastián, with SPRI, the Basque Government and Mondragon Unibertsitatea.
+  links:
+    - text: Summit website
+      url: https://quantumaisummit.entangle.es/
+
+- id: lima
+  row: 3
+  col: 13
+  span: 1
+  kind: community
+  icon: map-2
+  label: Lima
+  title: Quantum AI Hackathon Peru
+  role: Organiser and mentor
+  years: '2026'
+  bullets:
+    - Held in Lima. I mentored the teams working on quantum chemistry.
+
+- id: roadmap
+  row: 4
+  col: 10
+  span: 1
+  kind: policy
+  icon: route
+  label: Roadmap
+  title: Strategic Industry Roadmap
+  role: Led the 2025 update
+  years: '2025'
+  bullets:
+    - QuIC’s shared view of where Europe’s quantum industry is going, written with its working and expert groups.
+  links:
+    - text: Read the roadmap
+      url: https://www.euroquic.org/strategic-industry-roadmap-2025/
+
+- id: jtc
+  row: 4
+  col: 11
+  span: 1
+  kind: policy
+  icon: ruler-2
+  label: Standards
+  title: CEN-CENELEC JTC 22
+  role: QuIC’s representative
+  years: 2025 to now
+  bullets:
+    - The European committee that writes the standards for quantum technologies.
+  links:
+    - text: Policy work
+      url: /policy/
+
+- id: sria
+  row: 4
+  col: 12
+  span: 1
+  kind: policy
+  icon: books
+  label: EU agenda
+  title: Strategic Research and Industry Agenda
+  role: Led three chapters
+  years: '2026'
+  bullets:
+    - Europe’s agenda for quantum technologies up to 2035.
+    - My chapters cover capital for start-ups and scale-ups, intellectual property, and international cooperation.
+  links:
+    - text: Read the agenda
+      url: https://qt.eu/about-quantum-flagship/SRIA-2035
+
+- id: spe
+  row: 4
+  col: 13
+  span: 1
+  kind: policy
+  icon: server-2
+  label: SPE
+  title: Strategy for Post-Exascale, SPE
+  role: QuIC’s representative
+  years: 2026 to now
+  bullets:
+    - An EU project that plans what comes after today’s largest supercomputers, by combining them with AI and quantum.
+  links:
+    - text: Project page
+      url: https://cordis.europa.eu/project/id/101296624

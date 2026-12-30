@@ -1,0 +1,109 @@
+---
+// The path as a quantum circuit. The text of every block is in src/data/circuit.yaml.
+import Icon from './Icon.astro';
+import Link from './Link.astro';
+import Logo from './Logo.astro';
+import { circuit } from '../lib/data';
+
+const wires = ['Technology', 'Companies', 'Community', 'Policy'];
+const years: [number, number, number][] = [[2017, 2, 1], [2018, 3, 1], [2019, 4, 1], [2020, 5, 1], [2021, 6, 1], [2022, 7, 1], [2023, 8, 1], [2024, 9, 1], [2025, 10, 2], [2026, 12, 2]];
+// Width of each logo inside its block. Imeureka's is too wide for one column, so it keeps its icon.
+const inBlock: Record<string, number> = { quic: 104, entangle: 82, telefonica: 132, bbva: 92, mahou: 142 };
+---
+<section class="section bg-white" id="path">
+  <div class="section-head">
+    <h2>My path, drawn as a quantum circuit</h2>
+    <p class="lead">Each line is one side of my work, and they meet at QuIC. Press any block to open it.</p>
+  </div>
+  <div class="scroll" tabindex="0" role="group" aria-label="Circuit, from 2017 to 2026">
+    <div class="grid">
+      {wires.map((name, i) => (
+        <Fragment>
+          <div class="wire-name" style={`grid-area:${i + 1}/1`}>{name}</div>
+          <div class="wire" style={`grid-area:${i + 1}/2/${i + 2}/15`} />
+        </Fragment>
+      ))}
+      <div class="control-line" />
+      <div class="control-dot" />
+      {circuit.map((b) => (
+        <button type="button" class:list={['block', b.kind]} data-open={`block-${b.id}`} aria-haspopup="dialog" style={`grid-area:${b.row}/${b.col}/${b.row + b.rows}/${b.col + b.span};${b.rows > 1 ? 'height:calc(100% - 18px)' : ''}`}>
+          {b.logo && inBlock[b.logo] ? <Logo name={b.logo} width={inBlock[b.logo]} alt={b.label} /> : <Fragment><Icon name={b.icon} size={24} /><span>{b.label}</span></Fragment>}
+        </button>
+      ))}
+      {years.map(([y, col, span]) => <div style={`grid-area:5/${col}/6/${col + span}`}>{y}</div>)}
+    </div>
+  </div>
+  <p class="links"><a href="/experience/">Read it as a list</a></p>
+
+  {circuit.map((b) => (
+    <dialog id={`block-${b.id}`} aria-labelledby={`title-${b.id}`}>
+      <div class="window">
+        <div class="head">
+          <div class:list={['badge', b.kind, { wide: b.logo }]}>{b.logo ? <Logo name={b.logo} width={132} eager /> : <Icon name={b.icon} size={38} />}</div>
+          <button type="button" class="close" aria-label="Close" data-close><Icon name="x" size={24} /></button>
+        </div>
+        <div>
+          <h3 id={`title-${b.id}`}>{b.title}</h3>
+          <p class="role">{b.role}<br />{b.years}</p>
+        </div>
+        <ul>{b.bullets.map((t) => <li>{t}</li>)}</ul>
+        {b.links.length > 0 && <p class="links">{b.links.map((l) => <Link url={l.url}>{l.text}</Link>)}</p>}
+      </div>
+    </dialog>
+  ))}
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-open]').forEach((button) =>
+    button.addEventListener('click', () => (document.getElementById(button.dataset.open!) as HTMLDialogElement).showModal()),
+  );
+  document.querySelectorAll<HTMLDialogElement>('dialog').forEach((dialog) => {
+    dialog.querySelector('[data-close]')!.addEventListener('click', () => dialog.close());
+    // A press outside the window lands on the dialog element itself
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+  });
+</script>
+
+<style>
+  .lead { max-width: 28em; }
+  .scroll { overflow-x: auto; padding: 4px; }
+  .grid {
+    min-width: 1180px;
+    display: grid;
+    grid-template-columns: 108px repeat(8, minmax(0, 1.12fr)) repeat(4, minmax(0, 0.92fr)) 12px;
+    grid-template-rows: repeat(4, 92px) 32px;
+    column-gap: 8px;
+    align-items: center;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+  .wire-name { font-weight: 700; font-size: 17px; }
+  .wire { height: 2px; background: var(--indigo); }
+  .control-line { grid-area: 1 / 9 / 3 / 10; justify-self: center; align-self: start; margin-top: 46px; width: 2px; height: 58px; background: var(--indigo); }
+  .control-dot { grid-area: 1 / 9 / 2 / 10; justify-self: center; width: 18px; height: 18px; border-radius: 50%; background: var(--indigo); }
+
+  .block { position: relative; width: 100%; height: 74px; padding: 0 4px; border: 2px solid var(--indigo); font-size: 13.5px; font-weight: 600; line-height: 1.1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+  .block:hover { outline: 3px solid var(--focus); outline-offset: 1px; }
+  .technology { background: var(--blue); }
+  .companies { background: var(--white); }
+  .community { background: var(--apricot-light); }
+  .policy { background: var(--apricot); }
+  .centre { background: var(--indigo); color: var(--white); }
+
+  dialog { width: min(860px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: 0; border: 0; background: var(--white); color: var(--indigo); }
+  dialog::backdrop { background: rgb(27 31 94 / 0.6); }
+  .window { padding: clamp(24px, 3vw, 44px); display: flex; flex-direction: column; gap: 22px; }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 22px; }
+  .badge { min-width: 72px; min-height: 72px; display: grid; place-items: center; }
+  .badge.wide { padding: 12px 18px; }
+  .badge.companies { background: none; padding-left: 0; justify-items: start; }
+  .badge.companies:not(.wide) { background: var(--blue-light); justify-items: center; }
+  .window h3 { font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; }
+  .role { margin-top: 6px; }
+  ul { padding: 0 0 0 22px; display: flex; flex-direction: column; gap: 9px; line-height: 1.45; }
+  .close { flex: none; width: 48px; height: 48px; padding: 0; border: 0; background: #f0f3ff; display: grid; place-items: center; }
+
+  @media (max-width: 900px) {
+    .wire-name { position: sticky; left: -4px; z-index: 1; height: 74px; display: grid; align-items: center; background: var(--white); }
+  }
+</style>

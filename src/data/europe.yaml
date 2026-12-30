@@ -1,0 +1,30 @@
+# Where each country sits on the map of Europe (percent from the left and from the top) and where its name goes.
+# Countries in events.yaml that are not here are listed under "Outside Europe".
+
+Spain: { x: 23.06, y: 77.93, label: right }
+Portugal: { x: 8.37, y: 81.62, label: below }
+France: { x: 39.92, y: 46.7, label: right }
+United Kingdom: { x: 35.36, y: 35.95, label: left }
+Ireland: { x: 23.9, y: 26.86, label: left }
+Netherlands: { x: 45.76, y: 33.27, label: right }
+Denmark: { x: 60.46, y: 19.89, label: right }
+Germany: { x: 61.2, y: 39, label: below }
+Switzerland: { x: 48.04, y: 57.42, label: left }
+Italy: { x: 61.28, y: 60.1, label: right }
+Greece: { x: 93.65, y: 84.09, label: left }
+Austria: { x: 70.53, y: 48.17, label: right }
+Poland: { x: 77.27, y: 39.69, label: right }
+Belgium: { x: 44.48, y: 39.17, label: left }
+Luxembourg: { x: 48.14, y: 44.16, label: right }
+Czechia: { x: 65.68, y: 41.41, label: right }
+Slovakia: { x: 76.43, y: 45.23, label: right }
+Hungary: { x: 76.69, y: 49.92, label: right }
+Slovenia: { x: 67.13, y: 57.05, label: right }
+Croatia: { x: 71.93, y: 58.97, label: right }
+Romania: { x: 89.94, y: 54.06, label: left }
+Bulgaria: { x: 89.34, y: 66.22, label: left }
+Serbia: { x: 82.47, y: 61.83, label: right }
+Lithuania: { x: 81.85, y: 18.12, label: left }
+Latvia: { x: 80.99, y: 11.47, label: left }
+Sweden: { x: 63.49, y: 12.36, label: right }
+Norway: { x: 52.63, y: 8.72, label: right }

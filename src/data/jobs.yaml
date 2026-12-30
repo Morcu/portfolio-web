@@ -1,0 +1,104 @@
+# Experience page, newest first. The home circuit takes its job windows from here too.
+# logo: a file in src/assets/logos (without .png). icon is used when there is no logo.
+
+- id: quic
+  logo: quic
+  icon: atom
+  name: QuIC, European Quantum Industry Consortium
+  role: Head of Ecosystem Engagement and Strategic Programmes
+  years: 2024 to now
+  summary: The association of Europe’s quantum industry. I work remotely from Madrid.
+  bullets:
+    - Coordinate the working groups, the expert groups and the international groups of the QuIC Business Community, with companies, research centres and public bodies across Europe.
+    - Lead the market intelligence pillar of QuIC’s 2026 to 2029 strategy, and led the 2025 Strategic Industry Roadmap.
+    - 'Lead three chapters of the EU’s quantum research and industry agenda for 2026: intellectual property, international cooperation and funding.'
+    - Help draft position papers for the EU institutions, including those on the Quantum Act.
+    - Represent QuIC in European standardisation, at CEN-CENELEC JTC 22 and at the High-Level Forum on European Standardisation.
+    - Work on the EU projects QOMPASS, SPE and HarmoniQCI.
+    - Bring in new members, receive international delegations, and host the Q-Wave interviews and the matchmaking sessions between companies.
+  links:
+    - text: QuIC website
+      url: https://www.euroquic.org/
+    - text: Policy work
+      url: /policy/
+
+- id: entangle
+  logo: entangle
+  icon: users-group
+  name: Entangle Tech Hub
+  role: Co-founder
+  years: 2019 to now
+  summary: A non-profit that builds Spain’s quantum and deep-tech ecosystem.
+  bullets:
+    - Run the Quantum Madrid, Quantum Barcelona and Quantum Valencia communities, with more than 2,300 members.
+    - Co-organise the Quantum x AI Summit in San Sebastián and the Quantum Madrid hackathon, part of Qiskit Fall Fest.
+    - Work with La Nave, from Madrid City Council, on Q-MAD, its programme for quantum start-ups.
+  links:
+    - text: entangle.es
+      url: https://entangle.es/
+    - text: Quantum Madrid
+      url: https://www.meetup.com/quantummadrid/
+
+- id: mahou
+  logo: mahou
+  icon: beer
+  name: Mahou San Miguel
+  role: New Technologies Expert
+  years: 2022 to 2024
+  summary: Innovation at one of Spain’s largest breweries.
+  bullets:
+    - Led projects in generative AI, quantum computing, robotics, IoT and blockchain, from the first idea to the business plan and the rollout.
+    - Worked with the Open Innovation team and with departments across the company.
+    - Spent the last year on strategy and generative AI.
+  links:
+    - text: Mahou San Miguel
+      url: https://www.mahou-sanmiguel.com/
+
+- id: imeureka
+  logo: imeureka
+  icon: shield-check
+  name: Imeureka
+  role: R&D Manager
+  years: 2021 to 2022
+  summary: AI for the insurance sector.
+  bullets:
+    - Led a team of six.
+    - Built tools to compare insurance contracts automatically, manage claims and recommend products.
+    - Looked after the relationship with clients and partners.
+
+- id: bbva
+  logo: bbva
+  icon: building-bank
+  name: BBVA AI Factory
+  role: AI Developer
+  years: 2019 to 2021
+  summary: The bank’s AI team, at BBVA Next Technologies.
+  bullets:
+    - Built the recommender in the bank’s mobile app, language tools and dynamic pricing models.
+    - Helped the quantum computing team turn research into working code.
+
+- id: singularbot
+  icon: hanger
+  name: SingularBot
+  role: Founder and CEO
+  years: 2019 to 2023
+  summary: An AI assistant that sees, listens and recommends products in fashion shops.
+  bullets:
+    - Built the assistant, which found a product in the shop or suggested similar ones by voice, text or image.
+    - 'Won the Santander Explorer award in 2019, with a stay in Silicon Valley: Stanford, Singularity University, Google, Facebook and Salesforce.'
+    - Joined the Startupbootcamp FashionTech accelerator in Milan.
+    - Took the same ideas to art with Galeristik.
+
+- id: telefonica
+  logo: telefonica
+  icon: microphone-2
+  name: Telefónica
+  role: R&D Engineer
+  years: 2017 to 2019
+  summary: Research on virtual assistants.
+  bullets:
+    - Created BotCorn, an assistant for films and series. Its features went into Aura, Telefónica’s own AI.
+    - Ran AI projects to improve how the network works.
+  links:
+    - text: Telefónica
+      url: https://www.telefonica.com

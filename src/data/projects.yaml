@@ -1,0 +1,86 @@
+# Smaller projects, on the Projects page. The four large ones are written in src/pages/projects.astro.
+# group: quantum or ai.
+
+- group: quantum
+  name: Iterative Phase Estimation tutorial
+  year: '2021'
+  icon: git-merge
+  text: Co-author of one of the official Qiskit tutorials.
+  url: https://github.com/Qiskit/qiskit-tutorials/blob/master/tutorials/algorithms/09_IQPE.ipynb
+
+- group: quantum
+  name: Rustworkx
+  year: '2021'
+  icon: binary-tree
+  text: I added a tree generator to the graph library behind Qiskit, in Rust.
+  url: https://github.com/Qiskit/rustworkx/pull/463
+
+- group: quantum
+  name: Random circuits for Amazon Braket
+  year: '2023'
+  icon: cpu
+  text: A function in the algorithm library that AWS maintains.
+  url: https://github.com/amazon-braket/amazon-braket-algorithm-library/pull/122
+
+- group: quantum
+  name: A Sudoku on a quantum computer
+  year: '2023'
+  icon: grid-4x4
+  text: The puzzle written as a colouring problem and solved with QAOA.
+  url: https://github.com/Morcu/sudoku-colouring-problem-QAOA
+
+- group: quantum
+  name: Q-means
+  year: '2019'
+  icon: chart-dots
+  text: A quantum version of a classic way to group data, started at a Qiskit hackathon.
+  url: https://github.com/Morcu/q-means
+
+- group: quantum
+  name: Qiskit 101
+  year: '2020'
+  icon: presentation
+  text: Hands-on lab for a first quantum circuit.
+  url: https://github.com/Morcu/Qiskit_Hands-on-lab
+
+- group: ai
+  name: Environmental sounds
+  year: '2020'
+  icon: ear-scan
+  text: A model that tells rain from a siren or a dog barking.
+  url: https://github.com/Morcu/ESC-50-audio-clasification
+
+- group: ai
+  name: Plagiarism detector
+  year: '2019'
+  icon: zoom-check
+  text: Trained and deployed on AWS.
+  url: https://github.com/Morcu/Plagiarism_Detection_On_AWS
+
+- group: ai
+  name: Sentiment analysis app
+  year: '2019'
+  icon: mood-smile
+  text: A web app that reads the tone of a review.
+  url: https://github.com/Morcu/Sentiment_Analyisis_Model_AWS
+
+- group: ai
+  name: Image style transfer
+  year: '2019'
+  icon: photo-ai
+  text: Repaints a photo in the style of another picture.
+  url: https://github.com/Morcu/image-style-transfer
+
+- group: ai
+  name: Model quality checks
+  year: '2020'
+  icon: brand-github
+  text: Tests a machine learning model each time its code changes.
+  url: https://github.com/Morcu/ml-quality-cicd
+
+- group: ai
+  name: Text classification on Google Cloud
+  year: '2021'
+  icon: file-text
+  text: Sorts texts by topic.
+  url: https://github.com/Morcu/ml-on-gcp

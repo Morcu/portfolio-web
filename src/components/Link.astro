@@ -1,0 +1,7 @@
+---
+// A link when there is an address, plain text when there is not. Other websites open in a new tab.
+interface Props { url?: string; class?: string }
+const { url, class: cls } = Astro.props;
+const out = url?.startsWith('http');
+---
+{url ? <a href={url} class={cls} target={out ? '_blank' : undefined} rel={out ? 'noopener' : undefined}><slot /></a> : <slot />}

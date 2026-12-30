@@ -1,0 +1,28 @@
+---
+---
+<section class="notice" aria-label="Cookies" data-notice hidden>
+  <p>Can I count your visit? I use Google Analytics to see which pages people read. It sets cookies only if you accept. <a href="/privacy/">More about cookies</a></p>
+  <div>
+    <button type="button" data-choice="accepted">Accept</button>
+    <button type="button" data-choice="rejected">Reject</button>
+  </div>
+</section>
+<script>
+  type Choice = 'accepted' | 'rejected';
+  const cookies = (window as any).cookieChoice as { get(): Choice | null; set(value: Choice): void };
+  const notice = document.querySelector<HTMLElement>('[data-notice]')!;
+  notice.hidden = cookies.get() !== null;
+  notice.querySelectorAll<HTMLButtonElement>('[data-choice]').forEach((button) =>
+    button.addEventListener('click', () => { cookies.set(button.dataset.choice as Choice); notice.hidden = true; }),
+  );
+  document.querySelectorAll('[data-cookies]').forEach((button) =>
+    button.addEventListener('click', () => { notice.hidden = false; notice.querySelector('button')!.focus(); }),
+  );
+</script>
+<style>
+  .notice { position: fixed; z-index: 5; left: 16px; right: 16px; bottom: 16px; max-width: 760px; padding: 20px 24px; background: var(--white); border: 2px solid var(--indigo); display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; font-size: 16px; }
+  p { flex: 1 1 min(100%, 380px); }
+  div { display: flex; gap: 10px; }
+  button { min-width: 104px; padding: 11px 18px; border: 0; background: var(--indigo); color: var(--white); font-weight: 700; }
+  button:hover { text-decoration: underline; }
+</style>

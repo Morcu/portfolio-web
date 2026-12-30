@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Link from '../components/Link.astro';
+import PageTop from '../components/PageTop.astro';
+import { ANALYTICS_ID, EMAIL } from '../lib/site';
+const cookies = [
+  ['_ga', 'Tells one visitor from another', '2 years'],
+  [`_ga_${ANALYTICS_ID.slice(2)}`, 'Keeps track of the current visit', '2 years'],
+];
+---
+<Base title="Privacy and cookies, David Morcuende" description="What this website stores about your visit, and how to change your choice.">
+  <PageTop slot="top" title="Privacy and cookies" lead="What this website stores about your visit, and how to change your mind." />
+  <section class="section text">
+    <div>
+      <h2>Who runs this site</h2>
+      <p>David Morcuende, in Madrid, Spain. You can write to me {EMAIL ? <Fragment>at <a href={`mailto:${EMAIL}`}>{EMAIL}</a></Fragment> : <Fragment>on <Link url="https://www.linkedin.com/in/david-morcuende-cantador">LinkedIn</Link></Fragment>}.</p>
+    </div>
+    <div>
+      <h2>If you accept cookies</h2>
+      <p>Google Analytics records which pages you open, your approximate location, and the kind of device and browser you use. I use it to know what people read. Google processes the data for me, and it may do so outside the European Union.</p>
+      <table>
+        <thead><tr><th scope="col">Cookie</th><th scope="col">What it does</th><th scope="col">Lasts</th></tr></thead>
+        <tbody>{cookies.map((c) => <tr>{c.map((x) => <td>{x}</td>)}</tr>)}</tbody>
+      </table>
+      <p><Link url="https://policies.google.com/privacy">Google’s privacy policy</Link></p>
+    </div>
+    <div>
+      <h2>If you reject them</h2>
+      <p>Nothing is counted, and the site works the same. Your browser remembers your answer for two years, so I don’t ask again on every page.</p>
+      <p><button type="button" class="button" data-cookies>Change my choice</button></p>
+    </div>
+    <div>
+      <h2>Your rights</h2>
+      <p>You can ask me to see, correct or delete the data about you, or object to its use. You can also complain to the <Link url="https://www.aepd.es/">Spanish Data Protection Agency</Link>.</p>
+    </div>
+  </section>
+</Base>
+<style>
+  .text > div { display: flex; flex-direction: column; gap: 14px; max-width: 42em; font-size: 19px; }
+  .text h2 { font-size: 28px; font-weight: 700; letter-spacing: -0.01em; }
+  table { border-collapse: collapse; font-size: 17px; }
+  th, td { text-align: left; padding: 10px 20px 10px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  .button { border: 0; font-size: 18px; }
+</style>

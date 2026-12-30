@@ -1,0 +1,104 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Chat from '../components/Chat.astro';
+import Code from '../components/Code.astro';
+import Link from '../components/Link.astro';
+import PageTop from '../components/PageTop.astro';
+import Tile from '../components/Tile.astro';
+import { projects, writing } from '../lib/data';
+import fractal from '../assets/fractal.jpg';
+import linkshare from '../assets/linkshare.jpg';
+const groups = [
+  { title: 'More quantum code', list: projects.filter((p) => p.group === 'quantum') },
+  { title: 'More AI projects', list: projects.filter((p) => p.group === 'ai') },
+];
+---
+<Base title="Projects, David Morcuende" description="Software, AI and quantum art by David Morcuende, including the Qiskit provider for Amazon Braket. Most of it is open source.">
+  <PageTop slot="top" title="Some things I’ve built" lead="Software, AI and a bit of art. Most of it is open source, so you can look inside." />
+  <section class="large">
+    <article>
+      <div class="visual" style="background:var(--indigo);align-items:center"><Code /></div>
+      <div class="text">
+        <h2>Qiskit provider for Amazon Braket</h2>
+        <p class="meta">Open source, Python, 2022</p>
+        <p>Quantum programmers had to rewrite their code for each cloud. This tool lets them write a circuit once with Qiskit, IBM’s kit, and run it on any of the quantum computers in Amazon Braket. AWS presented it on its blog, and the Qiskit community maintains it today.</p>
+        <p class="links">
+          <Link url="https://aws.amazon.com/blogs/quantum-computing/introducing-the-qiskit-provider-for-amazon-braket">AWS blog</Link>
+          <Link url="https://github.com/qiskit-community/qiskit-braket-provider">Code</Link>
+          <Link url="https://medium.com/qiskit/why-i-built-a-provider-for-accessing-amazon-braket-hardware-with-qiskit-c37f723730e3">Why I built it</Link>
+        </p>
+      </div>
+    </article>
+    <article class="flip">
+      <Image class="photo" src={fractal} alt="A yellow and blue fractal from Qubit Carousel, framed on a gallery wall" widths={[700, 1400]} sizes="(max-width: 1050px) 100vw, 55vw" />
+      <div class="text">
+        <h2>Quantum fractals</h2>
+        <p class="meta">Art with Qiskit and Python, 2022 to 2023</p>
+        <p>Each image is drawn from the state of a qubit: change the qubit and the fractal changes with it. Qubit Carousel, made with Wiktor Mazin and Kate Marshall, was shown at Microscope Gallery in New York by IBM Quantum and Parsons School of Design.</p>
+        <p class="links">
+          <Link url="https://microscopegallery.com/quantum-art/">The exhibition</Link>
+          <Link url="https://github.com/wmazin/Visualizing-Quantum-Computing-using-fractals">Code</Link>
+          <Link url="https://medium.com/qiskit/creating-fractal-art-with-qiskit-df69427026a0">How it works</Link>
+        </p>
+      </div>
+    </article>
+    <article>
+      <div class="visual" style="background:var(--apricot-light);place-items:center"><Chat /></div>
+      <div class="text">
+        <h2>Morcu-bot</h2>
+        <p class="meta">Rasa, Docker and an Android app, 2018</p>
+        <p>You tell it what you feel like watching, by voice or in writing, and it recommends films and series. It was my degree project, four years before ChatGPT.</p>
+        <p class="links">
+          <Link url="https://e-archivo.uc3m.es/handle/10016/29508">Read the project</Link>
+          <Link url="https://github.com/Morcu/morcu-bot">Code</Link>
+        </p>
+      </div>
+    </article>
+    <article class="flip">
+      <div class="visual" style="background:#22325a;place-items:center"><Image src={linkshare} alt="Four screens of the NLinkshare app on Android" widths={[480, 960]} sizes="(max-width: 1050px) 90vw, 50vw" /></div>
+      <div class="text">
+        <h2>LinkShare</h2>
+        <p class="meta">Android app and Chrome extension, 2020</p>
+        <p>Save a link on your phone and open it on your computer, or the other way round. A later version keeps the links in a Notion database.</p>
+        <p class="links">
+          <Link url="https://play.google.com/store/apps/details?id=com.NLinkshare.linkshare">Google Play</Link>
+          <Link url="https://github.com/Morcu/linkshare">Code</Link>
+          <Link url="https://github.com/Morcu/linkShare_ChromeExtension">Chrome extension</Link>
+        </p>
+      </div>
+    </article>
+  </section>
+  {groups.map((g) => (
+    <section class="section small">
+      <h2>{g.title}</h2>
+      <div class="grid">
+        {g.list.map((p) => <div><Tile icon={p.icon} size={52} /><div><h3><Link url={p.url}>{p.name}</Link></h3><p>{p.text} {p.year}.</p></div></div>)}
+      </div>
+    </section>
+  ))}
+  <section class="section small last">
+    <h2>Things I’ve written</h2>
+    <div>{writing.map((w) => <div class="row"><h3>{<Link url={w.url}>{w.title}</Link>}</h3><span>{w.where}</span></div>)}</div>
+  </section>
+</Base>
+<style>
+  .large { padding: 64px var(--pad) 24px; display: flex; flex-direction: column; gap: 40px; }
+  article { display: flex; flex-wrap: wrap; background: var(--white); align-items: stretch; }
+  .flip { flex-direction: row-reverse; }
+  @media (max-width: 600px) { .large .visual, .large .photo { min-height: 280px; } }
+  .visual, .photo { flex: 1.25 1 min(100%, 520px); min-width: 0; min-height: 400px; }
+  .visual { display: grid; padding: clamp(24px, 4vw, 56px); overflow: hidden; }
+  .photo { width: 100%; height: auto; object-fit: cover; object-position: 60% 40%; }
+  .text { flex: 1 1 min(100%, 400px); min-width: 0; padding: 44px clamp(24px, 3.4vw, 52px); display: flex; flex-direction: column; justify-content: center; gap: 14px; font-size: 19px; }
+  .text h2 { font-size: 34px; letter-spacing: -0.015em; font-weight: 700; }
+  .meta { font-size: 18px; font-weight: 600; }
+  .links { font-size: 18px; }
+  .small { padding-block: 56px 24px; gap: 20px; }
+  .last { padding-bottom: 88px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 0 48px; }
+  .grid > div { display: flex; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .grid h3 { font-size: 21px; margin-bottom: 4px; }
+  .row h3 { flex: 1 1 min(100%, 520px); }
+  .row span { flex: 0 0 200px; }
+</style>

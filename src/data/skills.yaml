@@ -1,0 +1,13 @@
+# Tools and languages, on the Experience page.
+
+- name: Quantum
+  text: Qiskit, Amazon Braket, superconducting circuit simulation
+
+- name: AI
+  text: PyTorch, TensorFlow, LangChain
+
+- name: Code and cloud
+  text: Python, Rust, Node.js, Solidity, AWS, Docker
+
+- name: Languages
+  text: Spanish and Spanish Sign Language (native), English (C2)

@@ -1,0 +1,6 @@
+---
+import Icon from './Icon.astro';
+interface Props { icon: string; bg?: string; size?: number }
+const { icon, bg = 'var(--blue-light)', size = 56 } = Astro.props;
+---
+<div class="tile" style={`width:${size}px;height:${size}px;background:${bg}`}><Icon name={icon} size={Math.round(size * 0.55)} /></div>
