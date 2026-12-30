@@ -1,6 +1,8 @@
 ---
 import '@fontsource-variable/red-hat-display';
 import '../styles/global.css';
+import Analytics from '../components/Analytics.astro';
+import CookieNotice from '../components/CookieNotice.astro';
 import Footer from '../components/Footer.astro';
 interface Props { title: string; description: string; noindex?: boolean }
 const { title, description, noindex = false } = Astro.props;
@@ -11,6 +13,7 @@ const image = new URL('/og.png', Astro.site);
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <Analytics />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -34,6 +37,7 @@ const image = new URL('/og.png', Astro.site);
     <slot name="top" />
     <main id="content"><slot /></main>
     <Footer />
+    <CookieNotice />
     <script>
       // Browsers that still run the old site's service worker pick up the new one, which removes it.
       navigator.serviceWorker?.getRegistrations().then((all) => all.forEach((r) => r.update()));

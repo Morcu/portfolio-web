@@ -48,6 +48,10 @@ The counts, the filters and the map of Europe update by themselves. The lines on
 
 The email address is not in the code. Set `PUBLIC_CONTACT_EMAIL` in Netlify (Project configuration, Environment variables), or in a `.env` file on your computer. Without it, the footer shows the link to book a call.
 
+## Visits
+
+Google Analytics is set in `src/lib/site.ts` and runs only on davidmorcuende.com, after the visitor accepts the notice. Previews and your own computer are never counted. Do not add it again as a Netlify snippet.
+
 ## Credits
 
 Typeface: [Red Hat Display](https://fonts.google.com/specimen/Red+Hat+Display) (OFL). Icons: [Tabler Icons](https://tabler.io/icons) (MIT). The logos belong to their owners.

@@ -1,0 +1,58 @@
+---
+// Goes first in <head>. Google Analytics stays off until the visitor accepts.
+// The snippet saved in Netlify for the old site is held back too, and never counted twice.
+import { ANALYTICS_HOSTS, ANALYTICS_ID } from '../lib/site';
+---
+<script is:inline define:vars={{ id: ANALYTICS_ID, hosts: ANALYTICS_HOSTS }}>
+  (() => {
+    const KEY = 'cookie-choice';
+    const MONTHS = 24; // after this time the question is asked again
+    const live = hosts.includes(location.hostname);
+    let choice = null;
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY));
+      if (saved && Date.now() - saved.date < MONTHS * 30.4 * 864e5) choice = saved.value;
+    } catch { /* storage blocked: ask on each visit */ }
+
+    const off = `ga-disable-${id}`;
+    window[off] = !(live && choice === 'accepted');
+
+    window.dataLayer = window.dataLayer || [];
+    const tag = function () { window.dataLayer.push(arguments); };
+    const loaded = () => !!document.querySelector('script[src*="googletagmanager.com/gtag/js"]');
+    function start() {
+      if (loaded()) return false;
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+      document.head.append(script);
+      tag('js', new Date());
+      tag('config', id);
+      return true;
+    }
+    // Wait for the whole page, to know whether Netlify has already added the snippet
+    if (!window[off]) document.addEventListener('DOMContentLoaded', start);
+
+    window.cookieChoice = {
+      get: () => choice,
+      set(value) {
+        const before = choice;
+        choice = value;
+        try { localStorage.setItem(KEY, JSON.stringify({ value, date: Date.now() })); } catch { /* not saved */ }
+        window[off] = !(live && value === 'accepted');
+        if (value === 'accepted' && before !== 'accepted') {
+          if (live && !start()) tag('config', id);
+        }
+        if (value === 'rejected') {
+          for (const cookie of document.cookie.split('; ')) {
+            const name = cookie.split('=')[0];
+            if (!name.startsWith('_ga')) continue;
+            for (const domain of ['', `; domain=${location.hostname}`, `; domain=.${location.hostname.replace(/^www\./, '')}`]) {
+              document.cookie = `${name}=; max-age=0; path=/${domain}`;
+            }
+          }
+        }
+      },
+    };
+  })();
+</script>

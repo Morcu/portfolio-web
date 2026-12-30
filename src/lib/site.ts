@@ -22,3 +22,7 @@ export const PROFILES = [
   { text: 'Medium', url: 'https://morcu.medium.com' },
   { text: 'Entangle', url: 'https://entangle.es/' },
 ];
+
+// Google Analytics. It only runs on the published site and only after the visitor accepts.
+export const ANALYTICS_ID = 'G-F662LV6KR6';
+export const ANALYTICS_HOSTS = ['davidmorcuende.com', 'www.davidmorcuende.com'];
