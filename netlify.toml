@@ -5,6 +5,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # The old site left the Gatsby plugin installed in the Netlify dashboard. This turns it off.
+  NETLIFY_SKIP_GATSBY_BUILD_PLUGIN = "true"
 
 # The old site installed a service worker. Browsers must always get the new /sw.js, which removes it.
 [[headers]]
