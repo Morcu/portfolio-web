@@ -1,7 +1,7 @@
 // Links and texts that appear on every page.
 
 // The contact address is not written in the code. Set PUBLIC_CONTACT_EMAIL in Netlify
-// (Site configuration, Environment variables) or in a local .env file.
+// (Project configuration, Environment variables) or in a local .env file.
 // Without it, the footer offers the call booking link instead.
 export const EMAIL: string | undefined = import.meta.env.PUBLIC_CONTACT_EMAIL || undefined;
 
