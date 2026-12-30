@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Link from '../components/Link.astro';
+import PageTop from '../components/PageTop.astro';
+import Tile from '../components/Tile.astro';
+import { certificates, degrees } from '../lib/data';
+const groups = [
+  { id: 'quantum', name: 'Quantum', icon: 'atom' },
+  { id: 'software', name: 'AI and software', icon: 'cpu' },
+  { id: 'business', name: 'Business', icon: 'bulb' },
+];
+---
+<Base title="Studies and certificates, David Morcuende" description="Degrees and certificates of David Morcuende in quantum technologies, AI, software and business.">
+  <PageTop slot="top" title="Studies and certificates" lead="The titles with a link open the official badge or the page of the course." />
+  <section class="note" style="background:var(--apricot)">
+    <Tile icon="award" bg="var(--white)" size={88} />
+    <div><h2>2026 Qiskit Fall Fest Mentor</h2><p>My latest one. IBM gave it to me in December 2026 for hosting the Quantum Madrid hackathon and mentoring its teams.</p></div>
+    <a class="button" href="https://www.credly.com/badges/c877bb9f-c40e-4b5e-955b-39a0ad08fe6a" target="_blank" rel="noopener">See the badge</a>
+  </section>
+  <section class="section bg-white">
+    <h2>Degrees</h2>
+    <div class="degrees">{degrees.map((d) => <div><h3><Link url={d.url}>{d.title}</Link></h3><p class="years">{d.years}</p><p>{d.text}</p></div>)}</div>
+  </section>
+  <section class="groups">
+    {groups.map((g) => (
+      <div class="group">
+        <div class="name"><Tile icon={g.icon} /><h2>{g.name}</h2></div>
+        <div class="list">
+          {certificates.filter((c) => c.group === g.id).map((c) => <div class="row"><span class="date">{c.date}</span><h3><Link url={c.url}>{c.title}</Link></h3><span class="issuer">{c.issuer}</span></div>)}
+        </div>
+      </div>
+    ))}
+  </section>
+  <section class="note bg-blue">
+    <Tile icon="trophy" bg="var(--white)" size={88} />
+    <div><h2>Santander Explorer award</h2><p>For SingularBot, in October 2019. The prize was a stay in Silicon Valley, with classes at Stanford and Singularity University.</p></div>
+  </section>
+</Base>
+<style>
+  .degrees { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px; }
+  .degrees > div { border-top: 4px solid var(--indigo); padding-top: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .degrees h3 { font-size: 26px; line-height: 1.2; text-wrap: balance; }
+  .years { font-weight: 600; }
+  .groups { padding: 72px var(--pad) 40px; }
+  .group { display: flex; flex-wrap: wrap; gap: 16px 40px; padding-bottom: 56px; }
+  .name { flex: 0 0 240px; display: flex; gap: 16px; align-items: center; align-self: flex-start; }
+  .name h2 { font-size: 26px; line-height: 1.15; letter-spacing: 0; font-weight: 700; }
+  .list { flex: 1 1 min(100%, 600px); min-width: 0; }
+  .row { padding: 15px 0; }
+  .row h3 { flex: 1 1 min(100%, 420px); font-size: 20px; }
+  .date { flex: 0 0 120px; }
+  .issuer { flex: 0 0 260px; }
+</style>

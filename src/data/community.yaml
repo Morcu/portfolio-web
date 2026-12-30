@@ -1,0 +1,23 @@
+# Community and mentoring, on the Experience page.
+
+- icon: school
+  name: NYU Abu Dhabi hackathon
+  role: Mentor
+  text: Every edition from 2022 to 2025. A quantum computing and AI hackathon for social good.
+  url: https://hackathon.nyuad.nyu.edu/
+
+- icon: presentation
+  name: Qiskit Advocate, IBM
+  role: Since 2020
+  text: I teach quantum computing with IBM’s open-source tools and contribute code to them.
+  url: https://www.credly.com/badges/53f0c0ea-4fd8-4a8e-87c3-0b0cc465e9fd
+
+- icon: scale
+  name: Spanish Quantum Alliance, SQuA
+  role: Co-chair of the statutes working group
+  text: The alliance that is bringing Spain’s quantum community together.
+
+- icon: map-2
+  name: Quantum AI Hackathon Peru
+  role: Organiser and mentor
+  text: Lima, 2026. I mentored the teams on the quantum chemistry challenge.

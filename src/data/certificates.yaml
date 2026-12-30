@@ -1,0 +1,138 @@
+# Certificates, newest first. group: quantum, software or business.
+# The highlight at the top of the page is written in src/pages/certificates.astro.
+
+- group: quantum
+  date: Dec 2026
+  title: 2026 Qiskit Fall Fest Mentor
+  issuer: IBM
+  url: https://www.credly.com/badges/c877bb9f-c40e-4b5e-955b-39a0ad08fe6a
+
+- group: quantum
+  date: Aug 2025
+  title: Quantum Business Foundations
+  issuer: IBM
+  url: https://www.credly.com/badges/3afc40eb-ff78-4d28-98ab-3d0b0a4398ad
+
+- group: quantum
+  date: Aug 2025
+  title: QBronze and QNickel
+  issuer: QWorld
+
+- group: quantum
+  date: July 2025
+  title: Basics of Quantum Information
+  issuer: IBM
+  url: https://www.credly.com/badges/fedfd3f6-d055-4eb7-8abc-6db50349cd37
+
+- group: quantum
+  date: Mar 2025
+  title: Open-Source Tools for Quantum Science and Technology
+  issuer: ICFO, Barcelona
+
+- group: quantum
+  date: Aug 2024
+  title: Qiskit Global Summer School, Quantum Excellence
+  issuer: IBM
+  url: https://www.credly.com/badges/7ad917db-1916-41ed-b669-62d2482041a0
+
+- group: quantum
+  date: Nov 2023
+  title: 'AWS Knowledge: Amazon Braket'
+  issuer: Amazon Web Services
+  url: https://www.credly.com/badges/9a91d8a5-ad07-4a18-bc45-5005b5e01989
+
+- group: quantum
+  date: Oct 2023
+  title: Quantum Developer Certification
+  issuer: Classiq
+
+- group: quantum
+  date: Sept 2023
+  title: Qiskit Global Summer School, Quantum Excellence
+  issuer: IBM
+  url: https://www.credly.com/badges/91682448-65c6-40f7-af3e-3c9c77630785
+
+- group: quantum
+  date: Jan 2023
+  title: Qiskit Advocate Mentorship Program, autumn 2022
+  issuer: IBM
+  url: https://www.credly.com/badges/75a4baff-5563-4ef9-aa3a-2eb288c920cc
+
+- group: quantum
+  date: Sept 2022
+  title: Summer School on Quantum Computing
+  issuer: UIMP, CSIC and SuperQuLAN
+
+- group: quantum
+  date: June 2022
+  title: Qiskit Advocate Mentorship Program, spring 2022
+  issuer: IBM
+  url: https://www.credly.com/badges/05f7b85f-574a-4ca7-9fb5-ab46d15e5f3c
+
+- group: quantum
+  date: Sept 2020
+  title: Qiskit Advocate
+  issuer: IBM
+  url: https://www.credly.com/badges/53f0c0ea-4fd8-4a8e-87c3-0b0cc465e9fd
+
+- group: quantum
+  date: July 2020
+  title: Qiskit Global Summer School
+  issuer: IBM
+
+- group: software
+  date: Feb 2022
+  title: Create DApps with NFT tokens on Ethereum
+  issuer: Udemy
+  url: https://www.udemy.com/certificate/UC-4b9feeda-3aca-49bf-af98-71b3eed47447/
+
+- group: software
+  date: July 2020
+  title: 'Deep Learning with PyTorch: Zero to GANs'
+  issuer: Jovian
+
+- group: software
+  date: '2020'
+  title: Machine Learning Engineer Nanodegree
+  issuer: Udacity
+
+- group: software
+  date: '2020'
+  title: Intel Edge AI Scholarship
+  issuer: Udacity
+
+- group: software
+  date: Dec 2018
+  title: PyTorch Scholarship Challenge
+  issuer: Udacity
+
+- group: software
+  date: Dec 2018
+  title: Salesforce Administrator
+  issuer: Salesforce
+
+- group: software
+  date: May 2018
+  title: Docker Mastery
+  issuer: Udemy
+
+- group: software
+  date: Nov 2017
+  title: Google Developer Challenge Scholarship
+  issuer: Udacity
+
+- group: software
+  date: '2014'
+  title: Android programming
+  issuer: Master.D
+
+- group: business
+  date: June 2022
+  title: Prepare to Launch
+  issuer: Babson College, United States
+  url: https://www.babson.edu/
+
+- group: business
+  date: May 2019
+  title: Entrepreneurship Pathway
+  issuer: CISE, Santander

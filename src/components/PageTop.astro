@@ -1,0 +1,15 @@
+---
+import Header from './Header.astro';
+interface Props { title: string; lead: string }
+const { title, lead } = Astro.props;
+---
+<div class="top dark">
+  <Header />
+  <div class="title"><h1>{title}</h1><p>{lead}</p></div>
+</div>
+<style>
+  .top { background: var(--indigo); }
+  .title { padding: 48px var(--pad) 64px; display: flex; flex-wrap: wrap; gap: 20px 80px; align-items: flex-end; }
+  h1 { flex: 999 1 min(100%, 560px); min-width: 0; font-size: clamp(40px, 5vw, 72px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 600; text-wrap: balance; }
+  p { flex: 1 1 min(100%, 400px); font-size: 20px; color: var(--on-dark); text-wrap: pretty; }
+</style>

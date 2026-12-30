@@ -1,0 +1,652 @@
+# Events, newest first. This is the file to edit after each trip.
+# kind: talk (speaking or moderating), webinar (Q-Wave), organise (organising or mentoring), attend (taking part).
+# country: leave it out for online events. New countries appear on the map or in the list by themselves.
+# home: true shows the event under "On stage lately" on the home page.
+
+- year: 2026
+  when: Dec
+  name: European Quantum Technologies Conference
+  place: Dublin
+  country: Ireland
+  kind: talk
+  role: 'Moderator of two panels: Scaling beyond the Prototype, and Europe’s Hidden Champions'
+  url: https://abbey-eqtc-2026-programme.eventsairsite.com/
+  home: true
+
+- year: 2026
+  when: Nov
+  name: Quantum Madrid hackathon
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Organiser, at 42 Madrid
+  url: https://quantummadrid.github.io/
+
+- year: 2026
+  when: Nov
+  name: UK National Quantum Technologies Showcase
+  place: London
+  country: United Kingdom
+  kind: attend
+  role: On the QuIC stand
+
+- year: 2026
+  when: Nov
+  name: QBC Summit
+  place: Paris-Saclay
+  country: France
+  kind: talk
+  role: Moderator, Building the European Quantum Supply Chain
+  url: https://qbc-summit.org/
+  home: true
+
+- year: 2026
+  when: Oct
+  name: 'The Entropy Nexus: Quantum Sovereignty'
+  place: Madrid
+  country: Spain
+  kind: talk
+  role: Master of ceremonies for the whole day
+  url: https://lnkd.in/p/eybTPnZR
+  home: true
+
+- year: 2026
+  when: Oct
+  name: Quantum AI Hackathon Peru
+  place: Lima
+  country: Peru
+  kind: organise
+  role: Organiser, and mentor of the quantum chemistry challenge
+
+- year: 2026
+  when: Oct
+  name: Quantum Madrid at Espacio Fundación Telefónica
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Host of the visit to the Quantum Revolution exhibition
+  url: https://www.meetup.com/quantummadrid/events/316468534/
+
+- year: 2026
+  when: Sept
+  name: QCI Days
+  place: Padua
+  country: Italy
+  kind: talk
+  role: Speaker, Building the Quantum Comms Industry Together
+  url: https://qci-days.eu/qci-days/
+  home: true
+
+- year: 2026
+  when: Sept
+  name: SPE workshop on the post-exascale era
+  place: Dublin
+  country: Ireland
+  kind: talk
+  role: Moderator of the table on policy, sovereignty and sustainability
+
+- year: 2026
+  when: Sept
+  name: EuroHPC User Days
+  place: Dublin
+  country: Ireland
+  kind: attend
+  role: Representing QuIC
+  url: https://userdays2026.eurohpc-ju.europa.eu/
+
+- year: 2026
+  when: Sept
+  name: Quantum Madrid meetup
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Host, a practical guide for investors in quantum
+  url: https://www.meetup.com/quantummadrid/events/316382510/
+
+- year: 2026
+  when: July
+  name: HarmoniQCI kick-off
+  place: Vienna
+  country: Austria
+  kind: attend
+  role: Representing QuIC
+
+- year: 2026
+  when: July
+  name: Europe-Korea Conference
+  place: Toulouse
+  country: France
+  kind: talk
+  role: Panellist, From Lab to Market
+  url: https://www.ekc2026.org/page/programme/special
+
+- year: 2026
+  when: June
+  name: QTYR 2026
+  place: Valencia
+  country: Spain
+  kind: talk
+  role: Moderator, Industry Session
+
+- year: 2026
+  when: June
+  name: Optica Quantum 2.0
+  place: Glasgow
+  country: United Kingdom
+  kind: talk
+  role: Panellist, National Quantum Strategies and International Collaboration
+  url: https://technologyscotland.scot/event-recap-optica-quantum-2-0/
+  home: true
+
+- year: 2026
+  when: June
+  name: Strategy for Post-Exascale kick-off
+  place: Paris
+  country: France
+  kind: attend
+  role: Representing QuIC
+  url: https://www.epcc.ed.ac.uk/whats-happening/articles/strategy-post-exascale-shaping-european-union-future-hpc-ai-and-quantum
+
+- year: 2026
+  when: June
+  name: Quantum x AI Summit
+  place: San Sebastián
+  country: Spain
+  kind: organise
+  role: Co-organiser, with Entangle
+  url: https://quantumaisummit.entangle.es/
+
+- year: 2026
+  when: May
+  name: Q-Expo
+  place: Bilbao
+  country: Spain
+  kind: talk
+  role: Speaker on European sovereignty, on the stand of Spain’s Ministry for Digital Transformation
+  url: https://qexpo.org/
+
+- year: 2026
+  when: May
+  name: Quantum Madrid meetup
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Myths and realities of quantum computing
+  url: https://www.meetup.com/quantummadrid/events/314293057/
+
+- year: 2026
+  when: May
+  name: Quantum Diplomacy in Action, GESDA and Open Quantum Institute
+  place: Geneva
+  country: Switzerland
+  kind: attend
+  role: Representing QuIC
+
+- year: 2026
+  when: Apr
+  name: CEN-CENELEC JTC 22 plenary
+  place: Delft
+  country: Netherlands
+  kind: attend
+  role: QuIC’s liaison with the standards committee
+
+- year: 2026
+  when: Apr
+  name: Quantum Madrid meetup
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Fujitsu’s work in quantum computing
+  url: https://www.meetup.com/quantummadrid/events/313816458/
+
+- year: 2026
+  when: Mar
+  name: Quantum Madrid meetup
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: The global quantum ecosystem
+  url: https://www.meetup.com/quantummadrid/events/313411245/
+
+- year: 2026
+  when: Mar
+  name: Mobile World Congress
+  place: Barcelona
+  country: Spain
+  kind: attend
+  role: Attendee
+  url: https://www.mwcbarcelona.com
+
+- year: 2026
+  when: Feb
+  name: International Year of Quantum closing ceremony
+  place: Accra
+  country: Ghana
+  kind: talk
+  role: Speech, and panellist on Quantum Science for Global Development
+  url: https://quantum2025.org/iyq-closing-ceremony-information-2/
+  home: true
+
+- year: 2026
+  when: Jan
+  name: 'Q-Wave: trapped ions, with QUDORA'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtu.be/SN-0OaZm7Ws
+
+- year: 2025
+  when: Dec
+  name: International Quantum Business Conference
+  place: Santiago de Compostela
+  country: Spain
+  kind: talk
+  role: Speaker
+
+- year: 2025
+  when: Nov
+  name: QBC Summit at CERN
+  place: Geneva
+  country: Switzerland
+  kind: organise
+  role: Steering committee
+
+- year: 2025
+  when: Nov
+  name: Gradiant workshop
+  place: Online
+  kind: talk
+  role: Speaker on QuIC and the Quantum Europe Strategy
+  url: https://gradiant.org/wp-content/uploads/2025/11/2025.11.19_Programa_Workshop_OK-1.pdf
+
+- year: 2025
+  when: Nov
+  name: European Quantum Technologies Conference
+  place: Copenhagen
+  country: Denmark
+  kind: organise
+  role: Helped put together the session on quantum software
+  url: https://eqtc2025.ku.dk/programme/
+
+- year: 2025
+  when: Nov
+  name: Quantum Madrid hackathon
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Organiser, with UPM and Qiskit Fall Fest
+
+- year: 2025
+  when: Oct
+  name: 'Q-Wave: quantum and AI'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/g8eG6uVxbTA
+
+- year: 2025
+  when: Oct
+  name: EU-Canada Digital Partnership Week on Standards
+  place: Online
+  kind: talk
+  role: Speaker, and moderator on post-quantum security
+  url: https://instarstandards.org/events/eu-canada-digital-partnership-week-ict-standardisation
+
+- year: 2025
+  when: Oct
+  name: Quantum Industry Day in Switzerland
+  place: Geneva
+  country: Switzerland
+  kind: talk
+  role: Panellist, International Quantum
+  url: https://nano.swiss/event/quantum-industry-day-2025
+
+- year: 2025
+  when: Oct
+  name: Swissnex Quantum Summit
+  place: Geneva
+  country: Switzerland
+  kind: talk
+  role: Panellist, Building National and Regional Initiatives
+  url: https://swissnex.org/event/2025-swissnex-quantum-summit/
+
+- year: 2025
+  when: Oct
+  name: Quside Showcase Day, The Entropy Nexus
+  place: Madrid
+  country: Spain
+  kind: talk
+  role: Flash talk, Building Europe’s Quantum Industry Network
+  url: https://quside.com/flash-talks-six-perspectives-on-building-europes-quantum-future/
+
+- year: 2025
+  when: Sept
+  name: QUASAR kick-off, NATO SPS
+  place: Online
+  kind: talk
+  role: Invited speaker
+  url: https://quasar-project.it/media-room/kom-19th-september-2025.html
+
+- year: 2025
+  when: Sept
+  name: 'Q-Wave: the Quantum Europe Strategy'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/vN-Kwhyr4XY
+
+- year: 2025
+  when: Sept
+  name: Q-STAR and G-QuAT Joint Symposium
+  place: Tokyo
+  country: Japan
+  kind: talk
+  role: Panellist
+
+- year: 2025
+  when: July
+  name: 'Q-Wave: the CERN Quantum Technology Initiative'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtu.be/TTMZ17N7Y50
+
+- year: 2025
+  when: June
+  name: World of Quantum
+  place: Munich
+  country: Germany
+  kind: attend
+  role: On the QuIC stand
+
+- year: 2025
+  when: June
+  name: 'Q-Wave: quantum algorithms for macroeconomics, with JoS Quantum'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/zfc4bjjVBdo
+
+- year: 2025
+  when: June
+  name: Joint Research Centre, opening of its EuroQCI link
+  place: Ispra
+  country: Italy
+  kind: talk
+  role: Speaker
+
+- year: 2025
+  when: May
+  name: 'Q-Wave: the economic impact of quantum, with Oxford Economics'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://www.youtube.com/watch?v=ka27JrQYoFk
+
+- year: 2025
+  when: May
+  name: Q-Expo
+  place: Amsterdam
+  country: Netherlands
+  kind: talk
+  role: Moderator, Working on European Standards for Quantum Technologies
+  url: https://qexpo.org/
+
+- year: 2025
+  when: Apr
+  name: QCI Days
+  place: Athens
+  country: Greece
+  kind: talk
+  role: Panellist, Industrialisation of QKD
+  url: https://qci-days.eu/wp-content/uploads/2025/04/Agenda-QCIDaysAthens2025-2025-04-27.pdf
+
+- year: 2025
+  when: Apr
+  name: NYU Abu Dhabi Hackathon
+  place: Abu Dhabi
+  country: United Arab Emirates
+  kind: organise
+  role: Mentor
+  url: https://hackathon.nyuad.nyu.edu/year/2025/
+
+- year: 2025
+  when: Apr
+  name: CEN-CENELEC JTC 22
+  place: Paris
+  country: France
+  kind: talk
+  role: Presented QuIC to the standards committee
+
+- year: 2025
+  when: Apr
+  name: 'Q-Wave: quantum keys from space, with mBryonics'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/7LuNq6hoj9M
+
+- year: 2025
+  when: Mar
+  name: 'Q-Wave: the quantum landscape in Japan'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/apj4HGRJ9Jk
+
+- year: 2025
+  when: Mar
+  name: EuroHPC Summit
+  place: Kraków
+  country: Poland
+  kind: organise
+  role: Programme committee, and co-organiser of the session on HPC and quantum
+  url: https://www.eurohpc-ju.europa.eu/media-events/events/eurohpc-summit-2025-2025-03-18_en
+
+- year: 2025
+  when: Feb
+  name: 'Q-Wave: secure quantum communications, with Airbus'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/Md-y-WMISsA
+
+- year: 2025
+  when: Feb
+  name: International Year of Quantum opening ceremony
+  place: Paris
+  country: France
+  kind: attend
+  role: At UNESCO
+  url: https://quantum2025.org/
+
+- year: 2025
+  when: Jan
+  name: 'Q-Wave: free resources to learn quantum, with QTIndu'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/HSAqBgpW5KY
+
+- year: 2024
+  when: Nov
+  name: 'Q-Wave: scaling quantum computing, with VTT'
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://youtube.com/live/n9uGwTecsJo
+
+- year: 2024
+  when: Nov
+  name: European Quantum Technologies Conference
+  place: Lisbon
+  country: Portugal
+  kind: attend
+  role: On the QuIC and QUCATS stand
+
+- year: 2024
+  when: Nov
+  name: QBC Summit
+  place: Padua
+  country: Italy
+  kind: talk
+  role: Moderator, Tour d’Horizon on Standards and Benchmarking
+  url: https://www.euroquic.org/events/qbc-annual-summit/
+
+- year: 2024
+  when: Oct
+  name: GlobalPlatform TechTalk on Quantum Technologies
+  place: Online
+  kind: talk
+  role: Speaker
+
+- year: 2024
+  when: Oct
+  name: Horizon Deep Tech Summit
+  place: Madrid
+  country: Spain
+  kind: talk
+  role: Speaker on quantum strategies
+  url: https://horizondeeptech.com/
+
+- year: 2024
+  when: Oct
+  name: High-Level Forum on European Standardisation
+  place: Rome
+  country: Italy
+  kind: attend
+  role: Workshop on standards for quantum technologies
+  url: https://www.cencenelec.eu/news-events/events/2024/2024-10-01-hlf-ws-quantum/
+
+- year: 2024
+  when: Sept
+  name: Q-Wave, first episode
+  place: Online
+  kind: webinar
+  role: Host
+  url: https://www.youtube.com/@EuropeanQuantumIndustryConsort
+
+- year: 2024
+  when: Sept
+  name: Quantum Industry Day in Switzerland
+  place: Basel
+  country: Switzerland
+  kind: talk
+  role: Panellist, International Quantum
+  url: https://www.b2match.com/e/qidis24/components/43111
+
+- year: 2024
+  when: June
+  name: Q-Expo
+  place: Amsterdam
+  country: Netherlands
+  kind: talk
+  role: Moderator, panel of QuIC’s working groups
+  url: https://qexpo.org/
+
+- year: 2024
+  when: Apr
+  name: NYU Abu Dhabi Hackathon
+  place: Abu Dhabi
+  country: United Arab Emirates
+  kind: organise
+  role: Mentor of two teams, and opening talk
+  url: https://hackathon.nyuad.nyu.edu/year/2024/
+
+- year: 2024
+  when: Mar
+  name: Penn Quantum Conference
+  place: Online
+  kind: talk
+  role: Quantum and Qiskit introduction
+  url: https://pennquantumcomputing.github.io/speakers.html
+
+- year: 2023
+  when: Sept
+  name: Quantum.Tech
+  place: London
+  country: United Kingdom
+  kind: attend
+  role: Attendee
+
+- year: 2023
+  when: Apr
+  name: NYU Abu Dhabi Hackathon
+  place: Abu Dhabi
+  country: United Arab Emirates
+  kind: organise
+  role: Mentor
+  url: https://hackathon.nyuad.nyu.edu/
+
+- year: 2023
+  when: Spring
+  name: UPM Master’s in Quantum Computing
+  place: Madrid
+  country: Spain
+  kind: talk
+  role: Guest lecture
+
+- year: 2023
+  when: Mar
+  name: Quantum Art, Microscope Gallery
+  place: New York
+  country: United States
+  kind: organise
+  role: Exhibiting artist, Qubit Carousel
+  url: https://microscopegallery.com/quantum-art/
+
+- year: 2022
+  when: Sept
+  name: Amazon Braket workshop
+  place: Online
+  kind: organise
+  role: Co-organiser, with UPM and AWS
+
+- year: 2022
+  when: Mar
+  name: NYU Abu Dhabi Hackathon
+  place: Abu Dhabi
+  country: United Arab Emirates
+  kind: organise
+  role: Mentor, and opening-day talk on Qiskit
+  url: https://hackathon.nyuad.nyu.edu/
+
+- year: 2021
+  when: Oct
+  name: Quantum Madrid hackathon
+  place: Madrid
+  country: Spain
+  kind: organise
+  role: Organiser, as part of Qiskit Fall Fest
+
+- year: 2021
+  when: Feb
+  name: Northwestern University
+  place: Online
+  kind: talk
+  role: Qiskit workshop ahead of the student hackathon
+
+- year: 2020
+  when: Autumn
+  name: Codemotion Spain
+  place: Online
+  kind: talk
+  role: 90-minute quantum computing workshop
+
+- year: 2020
+  when: Jan
+  name: Quantum Madrid hands-on lab
+  place: Madrid
+  country: Spain
+  kind: talk
+  role: Qiskit 101, with UPM
+  url: https://github.com/Morcu/Qiskit_Hands-on-lab
+
+- year: 2019
+  when: Oct
+  name: Hacktoberfest at BBVA Next
+  place: Madrid
+  country: Spain
+  kind: talk
+  role: Your first open-source contribution
+  url: https://github.com/Morcu/Hacktoberfest_MeetUp

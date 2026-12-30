@@ -1,0 +1,24 @@
+# European projects, on the Policy page.
+
+- icon: hierarchy-2
+  name: QOMPASS
+  years: 2026 to 2029
+  text: The project that coordinates Europe’s Quantum Flagship, led by QuIC. I work on its observatory, on the research agenda and on bringing in end users.
+  url: https://cordis.europa.eu/project/id/101296593
+
+- icon: server-2
+  name: SPE, Strategy for Post-Exascale
+  years: 2026 to 2029
+  text: What comes after today’s supercomputers. I sit on the editorial board and help with the policy papers and the expert community.
+  url: https://cordis.europa.eu/project/id/101296624
+
+- icon: network
+  name: HarmoniQCI
+  years: 2026 to 2029
+  text: Quantum communication networks across Europe. I link the project with QuIC’s groups on standards and on quantum communications.
+  url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43152860/101304781
+
+- icon: history
+  name: QUCATS
+  years: Until March 2026
+  text: The coordination project before QOMPASS. I brought in the input of QuIC’s groups and worked on benchmarking.

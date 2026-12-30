@@ -1,0 +1,20 @@
+---
+// The real use of the Qiskit provider for Amazon Braket, drawn as code
+interface Props { short?: boolean }
+const { short = false } = Astro.props;
+const lines = [
+  ...(short ? [] : ['<i>from</i> qiskit_braket_provider <i>import</i> (', '    BraketProvider,', ')', '']),
+  'provider = BraketProvider()',
+  'backend = provider.get_backend(<b>"SV1"</b>)',
+  '',
+  'job = backend.run(circuit, shots=<b>1000</b>)',
+  'print(job.result().get_counts())',
+].join('\n');
+---
+<pre style={`font-size:${short ? 15 : 17}px`} set:html={lines} />
+<style>
+  pre { margin: 0; font-family: ui-monospace, Menlo, Consolas, monospace; line-height: 1.65; font-weight: 400; color: var(--on-dark); overflow: hidden; }
+  pre :global(i) { font-style: normal; color: var(--apricot); }
+  pre :global(b) { font-weight: 400; color: var(--blue); }
+  @media (max-width: 600px) { pre { font-size: 12.5px !important; } }
+</style>

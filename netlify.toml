@@ -1,0 +1,46 @@
+# These settings replace the ones saved in the Netlify dashboard for the old Gatsby site.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# The old site installed a service worker. Browsers must always get the new /sw.js, which removes it.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+
+# Addresses of the old site
+[[redirects]]
+  from = "/archive"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/archive_certs"
+  to = "/certificates/"
+  status = 301
+
+[[redirects]]
+  from = "/pensieve/*"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/resume.pdf"
+  to = "/experience/"
+  status = 302

@@ -1,0 +1,18 @@
+---
+import { NAV } from '../lib/site';
+const here = Astro.url.pathname;
+---
+<header>
+  <a class="name" href="/">David Morcuende</a>
+  <nav aria-label="Main">
+    {NAV.map((n) => <a href={n.url} aria-current={n.url === here ? 'page' : undefined}>{n.text}</a>)}
+  </nav>
+</header>
+<style>
+  header { padding: 28px var(--pad); display: flex; flex-wrap: wrap; gap: 8px 40px; justify-content: space-between; align-items: center; }
+  .name { font-weight: 700; font-size: 21px; padding: 10px 0; text-decoration: none; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 30px; font-size: 17px; }
+  nav a { padding: 10px 0; text-decoration: none; }
+  nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--apricot); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+  @media (max-width: 600px) { header { padding-block: 16px; } nav { gap: 0 22px; } }
+</style>

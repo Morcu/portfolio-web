@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Link from '../components/Link.astro';
+import PageTop from '../components/PageTop.astro';
+import Tile from '../components/Tile.astro';
+import { euProjects, papers, standards } from '../lib/data';
+---
+<Base title="Policy and strategy, David Morcuende" description="Position papers, European projects and standards for quantum technologies that David Morcuende works on with QuIC.">
+  <PageTop slot="top" title="Policy and strategy" lead="The papers, European projects and standards I work on, most of them with QuIC and its members." />
+  <section class="section bg-white papers">
+    <h2>Papers and consultations</h2>
+    <div>
+      {papers.map((p) => <div class="row"><span class="date">{p.date}</span><h3><Link url={p.url}>{p.title}</Link></h3><span class:list={['role', { strong: p.highlight }]}>{p.role}</span></div>)}
+    </div>
+  </section>
+  <section class="section bg-blue">
+    <h2>European projects</h2>
+    <div class="cards">
+      {euProjects.map((p) => <div class="card"><Tile icon={p.icon} bg="var(--white)" size={60} /><div><h3><Link url={p.url}>{p.name}</Link></h3><p class="meta">{p.years}</p><p>{p.text}</p></div></div>)}
+    </div>
+  </section>
+  <section class="section bg-apricot">
+    <h2>Standards and international work</h2>
+    <div class="cards">
+      {standards.map((p) => <div class="card"><Tile icon={p.icon} bg="var(--white)" size={60} /><div><h3 style="margin-bottom:6px"><Link url={p.url}>{p.name}</Link></h3><p>{p.text}</p></div></div>)}
+    </div>
+  </section>
+</Base>
+<style>
+  .papers { gap: 28px; }
+  .date { flex: 0 0 120px; }
+  .row h3 { flex: 1 1 min(100%, 520px); }
+  .role { flex: 0 0 230px; }
+  .strong { font-weight: 700; }
+</style>

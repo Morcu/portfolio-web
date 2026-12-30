@@ -1,0 +1,29 @@
+# Articles, on the Projects page.
+
+- title: Why I built a provider for accessing Amazon Braket hardware with Qiskit
+  where: Qiskit blog, 2022
+  url: https://medium.com/qiskit/why-i-built-a-provider-for-accessing-amazon-braket-hardware-with-qiskit-c37f723730e3
+
+- title: Creating fractal art with Qiskit
+  where: Qiskit blog, 2023
+  url: https://medium.com/qiskit/creating-fractal-art-with-qiskit-df69427026a0
+
+- title: Solving a Sudoku as a coloring problem using Qiskit and QAOA
+  where: Medium, 2023
+  url: https://morcu.medium.com/solving-a-sudoku-as-a-coloring-problem-using-qiskit-and-qaoa-ef27720a85b0
+
+- title: Paquetes de Python (in Spanish)
+  where: Medium, 2022
+  url: https://morcu.medium.com/paquetes-de-python-18d544b3c0f9
+
+- title: How to approach a text classification problem, in three parts
+  where: Medium, 2021
+  url: https://morcu.medium.com/how-to-approach-a-text-classification-problem-part-1-3-a5743b41d0f7
+
+- title: How Shor’s algorithm can break RSA
+  where: Medium, 2020
+  url: https://morcu.medium.com/how-shors-algorithm-can-break-rsa-b365676363c1
+
+- title: Classifying environmental audio recordings
+  where: Jovian blog, 2020
+  url: https://blog.jovian.com/classifying-environmental-audio-recordings-9500a2112234

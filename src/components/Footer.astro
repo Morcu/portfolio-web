@@ -1,0 +1,16 @@
+---
+import Link from './Link.astro';
+import { BOOKING, EMAIL, PROFILES } from '../lib/site';
+const profiles = EMAIL ? [{ text: 'Book a call', url: BOOKING }, ...PROFILES] : PROFILES;
+---
+<footer id="contact">
+  {EMAIL ? <a class="main" href={`mailto:${EMAIL}`}>{EMAIL}</a> : <Link class="main" url={BOOKING}>Book a call with me</Link>}
+  <nav aria-label="Profiles">{profiles.map((p) => <Link url={p.url}>{p.text}</Link>)}</nav>
+</footer>
+<style>
+  footer { background: var(--apricot); padding: 64px var(--pad); display: flex; flex-wrap: wrap; gap: 24px 72px; justify-content: space-between; align-items: center; }
+  footer :global(a) { color: var(--indigo); }
+  footer :global(.main) { font-size: clamp(22px, 2.8vw, 40px); font-weight: 600; letter-spacing: -0.01em; text-underline-offset: 7px; padding: 8px 0; overflow-wrap: anywhere; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 32px; font-weight: 600; }
+  nav :global(a) { padding: 10px 0; }
+</style>
